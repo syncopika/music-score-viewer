@@ -1,0 +1,46 @@
+{
+    "name": "route_205",
+    "scorePath": "music/route_205/051326route205orchestralarrangementedit.pdf",
+    "trackPaths": {
+        "violins": "music/route_205/051326route205orchestralarrangementedit-VIOLINS.ogg",
+        "violas": "music/route_205/051326route205orchestralarrangementedit-VIOLAS.ogg",
+        "cellos": "music/route_205/051326route205orchestralarrangementedit-CELLOS.ogg",
+        "basses": "music/route_205/051326route205orchestralarrangementedit-BASSES.ogg",
+        "flutes": "music/route_205/051326route205orchestralarrangementedit-FLUTES.ogg",
+        "oboes": "music/route_205/051326route205orchestralarrangementedit-OBOE.ogg",
+        "clarinets": "music/route_205/051326route205orchestralarrangementedit-CLARINETS.ogg",
+        "bassoon": "music/route_205/051326route205orchestralarrangementedit-BASSOON.ogg",
+        "trombone": "music/route_205/051326route205orchestralarrangementedit-TROMBONE.ogg",
+        "tuba": "music/route_205/051326route205orchestralarrangementedit-TUBA.ogg",
+        "horns": "music/route_205/051326route205orchestralarrangementedit-HORNS.ogg",
+        "marimba": "music/route_205/051326route205orchestralarrangementedit-MARIMBA.ogg",
+        "percussion": "music/route_205/051326route205orchestralarrangementedit-PERCUSSION.ogg",
+        "timpani": "music/route_205/051326route205orchestralarrangementedit-TIMPANI.ogg",
+        "harp": "music/route_205/051326route205orchestralarrangementedit-HARP.ogg"
+    },
+    "notes": [
+        "This is an orchestral arrangement of the theme for Route 205 from Pokémon D/P/Pt.",
+        "The composer is Hitomi Sato."
+    ],
+    "duration": 64,
+    "startPage": 2,
+    "timeMarkers": {
+      "2": 3,
+      "3": 7,
+      "4": 11,
+      "5": 15,
+      "6": 19,
+      "7": 22,
+      "8": 27,
+      "9": 30,
+      "10": 35,
+      "11": 39,
+      "12": 42,
+      "13": 47,
+      "14": 49,
+      "15": 50,
+      "16": 54,
+      "17": 59,
+      "18": 64
+    }
+}
