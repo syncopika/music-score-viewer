@@ -1,0 +1,39 @@
+{
+    "name": "lively_forest",
+    "scorePath": "music/lively_forest/071816-ftobgmidea5.pdf",
+    "trackPaths": {
+        "violins": "music/lively_forest/071816-ftobgmidea5-VIOLINS.ogg",
+        "solo violin": "music/lively_forest/071816-ftobgmidea5-SOLO_VIOLIN.ogg",
+        "violas": "music/lively_forest/071816-ftobgmidea5-VIOLAS.ogg",
+        "cellos": "music/lively_forest/071816-ftobgmidea5-CELLOS.ogg",
+        "basses": "music/lively_forest/071816-ftobgmidea5-BASSES.ogg",
+        "harp": "music/lively_forest/071816-ftobgmidea5-HARP.ogg",
+        "piano": "music/lively_forest/071816-ftobgmidea5-PIANO.ogg",
+        "glockenspiel": "music/lively_forest/071816-ftobgmidea5-GLOCKENSPIEL.ogg",
+        "oboe": "music/lively_forest/071816-ftobgmidea5-OBOE.ogg",
+        "flute": "music/lively_forest/071816-ftobgmidea5-FLUTE.ogg",
+        "clarinet": "music/lively_forest/071816-ftobgmidea5-CLARINET.ogg",
+        "percussion": "music/lively_forest/071816-ftobgmidea5-PERCUSSION.ogg"
+    },
+    "notes": [
+        "This is a piece titled 'lively forest', which I composed in 2016 for a MMORPG game called 'Fantasy Tales Online'."
+    ],
+    "duration": 90,
+    "startPage": 1,
+    "timeMarkers": {
+      "1": 5,
+      "2": 10,
+      "3": 16,
+      "4": 23,
+      "5": 30,
+      "6": 38,
+      "7": 45,
+      "8": 52,
+      "9": 57,
+      "10": 64,
+      "11": 72,
+      "12": 77,
+      "13": 84,
+      "14": 90
+    }
+}
