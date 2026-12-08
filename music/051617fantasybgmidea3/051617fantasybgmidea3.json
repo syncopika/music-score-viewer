@@ -1,0 +1,33 @@
+{
+    "name": "051617fantasybgmidea3",
+    "scorePath": "music/051617fantasybgmidea3/051617fantasybgmidea3.pdf",
+    "trackPaths": {
+        "violins": "music/051617fantasybgmidea3/051617fantasybgmidea3-VIOLINS.ogg",
+        "violas": "music/051617fantasybgmidea3/051617fantasybgmidea3-VIOLAS.ogg",
+        "cellos": "music/051617fantasybgmidea3/051617fantasybgmidea3-CELLOS.ogg",
+        "solo cello": "music/051617fantasybgmidea3/051617fantasybgmidea3-CELLOSOLO.ogg",
+        "basses": "music/051617fantasybgmidea3/051617fantasybgmidea3-BASSES.ogg",
+        "piano": "music/051617fantasybgmidea3/051617fantasybgmidea3-PIANO.ogg",
+        "harp": "music/051617fantasybgmidea3/051617fantasybgmidea3-HARP.ogg",
+        "piano": "music/051617fantasybgmidea3/051617fantasybgmidea3-PIANO.ogg",
+        "flute": "music/051617fantasybgmidea3/051617fantasybgmidea3-FLUTE.ogg",
+        "clarinet": "music/051617fantasybgmidea3/051617fantasybgmidea3-CLARINET.ogg",
+        "bassoon": "music/051617fantasybgmidea3/051617fantasybgmidea3-BASSOON.ogg",
+        "oboe": "music/051617fantasybgmidea3/051617fantasybgmidea3-OBOE.ogg"
+    },
+    "notes": [
+        "This is an original composition I made for the game developer ArmouredBoar (armouredboar.itch.io) sometime in May of 2017."
+    ],
+    "duration": 90,
+    "startPage": 1,
+    "timeMarkers": {
+      "1": 10,
+      "2": 22,
+      "3": 35,
+      "4": 45,
+      "5": 57,
+      "6": 69,
+      "7": 83,
+      "8": 90
+    }
+}
